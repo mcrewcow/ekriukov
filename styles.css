@@ -245,6 +245,7 @@ a { color: inherit; }
 .project-card h3 { margin: 24px 0 2px; font-size: clamp(1.75rem,3.2vw,2.8rem); line-height: 1; letter-spacing: -.045em; }
 .project-subtitle { margin: 8px 0 0 !important; color: #c7cfda !important; font-weight: 650; }
 .project-card p { color: var(--muted); font-size: .84rem; line-height: 1.65; }
+.project-links { display: flex; flex-wrap: wrap; gap: 0 18px; }
 .text-link { display: inline-block; margin-top: 17px; color: var(--accent); text-decoration: none; font-size: .74rem; font-weight: 750; }
 
 /* Timeline */
